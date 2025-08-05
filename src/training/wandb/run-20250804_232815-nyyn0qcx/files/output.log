@@ -1,0 +1,13 @@
+✅ Using device: cpu
+Traceback (most recent call last):
+  File "/Users/shubh/Desktop/Ayna/src/training/train.py", line 27, in <module>
+    train_dataset = PolygonDataset(
+  File "/Users/shubh/Desktop/Ayna/src/utils/data_loader.py", line 23, in __init__
+    with open(json_path) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'dataset/training/data.json'
+Traceback (most recent call last):
+  File "/Users/shubh/Desktop/Ayna/src/training/train.py", line 27, in <module>
+    train_dataset = PolygonDataset(
+  File "/Users/shubh/Desktop/Ayna/src/utils/data_loader.py", line 23, in __init__
+    with open(json_path) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'dataset/training/data.json'

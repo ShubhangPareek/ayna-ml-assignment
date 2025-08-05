@@ -1,0 +1,33 @@
+{
+  "os":  "macOS-15.5-arm64-arm-64bit",
+  "python":  "CPython 3.10.12",
+  "startedAt":  "2025-08-04T18:24:01.311185Z",
+  "program":  "/Users/shubh/Desktop/Ayna/src/training/train.py",
+  "codePath":  "src/training/train.py",
+  "codePathLocal":  "src/training/train.py",
+  "email":  "pareekshubhang@gmail.com",
+  "root":  "/Users/shubh/Desktop/Ayna",
+  "host":  "Shubhangs-MacBook-Air.local",
+  "executable":  "/Users/shubh/.pyenv/versions/3.10.12/bin/python",
+  "cpu_count":  8,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "245107195904",
+      "used":  "193719951360"
+    }
+  },
+  "memory":  {
+    "total":  "8589934592"
+  },
+  "apple":  {
+    "name":  "Apple M2",
+    "ecpuCores":  4,
+    "pcpuCores":  4,
+    "gpuCores":  8,
+    "memoryGb":  8,
+    "swapTotalBytes":  "2147483648",
+    "ramTotalBytes":  "8589934592"
+  },
+  "writerId":  "meole7tpvlxn87qt73mpu7dm01iod08s"
+}

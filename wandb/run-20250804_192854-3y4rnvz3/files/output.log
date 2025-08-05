@@ -1,0 +1,61 @@
+✅ Using device: cuda
+[Epoch 1] Train Loss: 1.0213 | Val Loss: 4.9655
+[Epoch 2] Train Loss: 0.3416 | Val Loss: 11.3623
+[Epoch 3] Train Loss: 0.1568 | Val Loss: 1.9654
+[Epoch 4] Train Loss: 0.1311 | Val Loss: 0.7998
+[Epoch 5] Train Loss: 0.1136 | Val Loss: 0.5275
+[Epoch 6] Train Loss: 0.1120 | Val Loss: 0.1975
+[Epoch 7] Train Loss: 0.1065 | Val Loss: 0.1041
+[Epoch 8] Train Loss: 0.0947 | Val Loss: 0.0698
+[Epoch 9] Train Loss: 0.0886 | Val Loss: 0.0775
+[Epoch 10] Train Loss: 0.0810 | Val Loss: 0.0901
+[Epoch 11] Train Loss: 0.0824 | Val Loss: 0.0659
+[Epoch 12] Train Loss: 0.0756 | Val Loss: 0.0722
+[Epoch 13] Train Loss: 0.0814 | Val Loss: 0.0854
+[Epoch 14] Train Loss: 0.0695 | Val Loss: 0.0634
+[Epoch 15] Train Loss: 0.0648 | Val Loss: 0.0514
+[Epoch 16] Train Loss: 0.0674 | Val Loss: 0.0746
+[Epoch 17] Train Loss: 0.0577 | Val Loss: 0.0540
+[Epoch 18] Train Loss: 0.0621 | Val Loss: 0.0466
+[Epoch 19] Train Loss: 0.0597 | Val Loss: 0.0501
+[Epoch 20] Train Loss: 0.0517 | Val Loss: 0.0571
+[Epoch 21] Train Loss: 0.0536 | Val Loss: 0.0488
+[Epoch 22] Train Loss: 0.0543 | Val Loss: 0.0476
+[Epoch 23] Train Loss: 0.0489 | Val Loss: 0.0394
+[Epoch 24] Train Loss: 0.0526 | Val Loss: 0.0369
+[Epoch 25] Train Loss: 0.0545 | Val Loss: 0.0371
+[Epoch 26] Train Loss: 0.0461 | Val Loss: 0.0462
+[Epoch 27] Train Loss: 0.0498 | Val Loss: 0.0462
+[Epoch 28] Train Loss: 0.0462 | Val Loss: 0.0459
+[Epoch 29] Train Loss: 0.0426 | Val Loss: 0.0405
+[Epoch 30] Train Loss: 0.0420 | Val Loss: 0.0328
+[Epoch 31] Train Loss: 0.0477 | Val Loss: 0.0300
+[Epoch 32] Train Loss: 0.0468 | Val Loss: 0.0401
+[Epoch 33] Train Loss: 0.0449 | Val Loss: 0.0676
+[Epoch 34] Train Loss: 0.0493 | Val Loss: 0.1813
+[Epoch 35] Train Loss: 0.0434 | Val Loss: 0.0491
+[Epoch 36] Train Loss: 0.0436 | Val Loss: 0.0491
+[Epoch 37] Train Loss: 0.0415 | Val Loss: 0.0420
+[Epoch 38] Train Loss: 0.0398 | Val Loss: 0.0367
+[Epoch 39] Train Loss: 0.0428 | Val Loss: 0.0485
+[Epoch 40] Train Loss: 0.0408 | Val Loss: 0.0404
+Traceback (most recent call last):
+  File "/content/drive/Othercomputers/My Mac/Desktop/Ayna/src/training/train.py", line 102, in <module>
+    wandb.save("models/unetpp_polygon.pth")
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 398, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 456, in wrapper_fn
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 443, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 2079, in save
+    return self._save(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 2138, in _save
+    target_path.symlink_to(source_path)
+  File "/usr/lib/python3.11/pathlib.py", line 1198, in symlink_to
+    os.symlink(target, self, target_is_directory)
+OSError: [Errno 95] Operation not supported: '/content/drive/Othercomputers/My Mac/Desktop/Ayna/models/unetpp_polygon.pth' -> '/content/drive/Othercomputers/My Mac/Desktop/Ayna/wandb/run-20250804_192854-3y4rnvz3/files/models/unetpp_polygon.pth'

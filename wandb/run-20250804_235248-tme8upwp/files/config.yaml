@@ -1,0 +1,49 @@
+_wandb:
+    value:
+        cli_version: 0.21.0
+        e:
+            gug7k3b2s3cvl5t91c1s3a2juz1lv21g:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 8
+                    memoryGb: 8
+                    name: Apple M2
+                    pcpuCores: 4
+                    ramTotalBytes: "8589934592"
+                    swapTotalBytes: "2147483648"
+                codePath: src/training/train.py
+                codePathLocal: src/training/train.py
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "245107195904"
+                        used: "193717243904"
+                email: pareekshubhang@gmail.com
+                executable: /Users/shubh/.pyenv/versions/3.10.12/bin/python
+                host: Shubhangs-MacBook-Air.local
+                memory:
+                    total: "8589934592"
+                os: macOS-15.5-arm64-arm-64bit
+                program: /Users/shubh/Desktop/Ayna/src/training/train.py
+                python: CPython 3.10.12
+                root: /Users/shubh/Desktop/Ayna
+                startedAt: "2025-08-04T18:22:48.581868Z"
+                writerId: gug7k3b2s3cvl5t91c1s3a2juz1lv21g
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 41
+                - 105
+            "2":
+                - 1
+                - 41
+                - 105
+            "3":
+                - 13
+            "4": 3.10.12
+            "5": 0.21.0
+            "12": 0.21.0
+            "13": darwin-arm64

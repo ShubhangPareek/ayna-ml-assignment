@@ -1,0 +1,121 @@
+✅ Using device: cuda
+[Epoch 1] Train Loss: 0.9770 | Val Loss: 1.3859
+[Epoch 2] Train Loss: 0.3330 | Val Loss: 0.9169
+[Epoch 3] Train Loss: 0.1571 | Val Loss: 0.4026
+[Epoch 4] Train Loss: 0.1200 | Val Loss: 0.6297
+[Epoch 5] Train Loss: 0.1115 | Val Loss: 0.2580
+[Epoch 6] Train Loss: 0.0982 | Val Loss: 0.1448
+[Epoch 7] Train Loss: 0.0931 | Val Loss: 0.1185
+[Epoch 8] Train Loss: 0.0800 | Val Loss: 0.0766
+[Epoch 9] Train Loss: 0.0826 | Val Loss: 0.0691
+[Epoch 10] Train Loss: 0.0845 | Val Loss: 0.1260
+[Epoch 11] Train Loss: 0.0751 | Val Loss: 0.0663
+[Epoch 12] Train Loss: 0.0730 | Val Loss: 0.0905
+[Epoch 13] Train Loss: 0.0703 | Val Loss: 0.0758
+[Epoch 14] Train Loss: 0.0601 | Val Loss: 0.0946
+[Epoch 15] Train Loss: 0.0635 | Val Loss: 0.0542
+[Epoch 16] Train Loss: 0.0599 | Val Loss: 0.0543
+[Epoch 17] Train Loss: 0.0585 | Val Loss: 0.0590
+[Epoch 18] Train Loss: 0.0521 | Val Loss: 0.0500
+[Epoch 19] Train Loss: 0.0556 | Val Loss: 0.0453
+[Epoch 20] Train Loss: 0.0539 | Val Loss: 0.0529
+[Epoch 21] Train Loss: 0.0490 | Val Loss: 0.0443
+[Epoch 22] Train Loss: 0.0515 | Val Loss: 0.0346
+[Epoch 23] Train Loss: 0.0505 | Val Loss: 0.0630
+[Epoch 24] Train Loss: 0.0458 | Val Loss: 0.0357
+[Epoch 25] Train Loss: 0.0442 | Val Loss: 0.0333
+[Epoch 26] Train Loss: 0.0458 | Val Loss: 0.0416
+[Epoch 27] Train Loss: 0.0486 | Val Loss: 0.0452
+[Epoch 28] Train Loss: 0.0507 | Val Loss: 0.0393
+[Epoch 29] Train Loss: 0.0483 | Val Loss: 0.0432
+[Epoch 30] Train Loss: 0.0448 | Val Loss: 0.0441
+[Epoch 31] Train Loss: 0.0439 | Val Loss: 0.0384
+[Epoch 32] Train Loss: 0.0454 | Val Loss: 0.0390
+[Epoch 33] Train Loss: 0.0430 | Val Loss: 0.0357
+[Epoch 34] Train Loss: 0.0446 | Val Loss: 0.0419
+[Epoch 35] Train Loss: 0.0505 | Val Loss: 0.0406
+[Epoch 36] Train Loss: 0.0461 | Val Loss: 0.0430
+[Epoch 37] Train Loss: 0.0435 | Val Loss: 0.0367
+[Epoch 38] Train Loss: 0.0417 | Val Loss: 0.0337
+[Epoch 39] Train Loss: 0.0442 | Val Loss: 0.0337
+[Epoch 40] Train Loss: 0.0400 | Val Loss: 0.0465
+[Epoch 41] Train Loss: 0.0466 | Val Loss: 0.0424
+[Epoch 42] Train Loss: 0.0457 | Val Loss: 0.0350
+[Epoch 43] Train Loss: 0.0393 | Val Loss: 0.0463
+[Epoch 44] Train Loss: 0.0441 | Val Loss: 0.0520
+[Epoch 45] Train Loss: 0.0407 | Val Loss: 0.0337
+[Epoch 46] Train Loss: 0.0379 | Val Loss: 0.0370
+[Epoch 47] Train Loss: 0.0399 | Val Loss: 0.0307
+[Epoch 48] Train Loss: 0.0390 | Val Loss: 0.0403
+[Epoch 49] Train Loss: 0.0397 | Val Loss: 0.0439
+[Epoch 50] Train Loss: 0.0407 | Val Loss: 0.0401
+[Epoch 51] Train Loss: 0.0390 | Val Loss: 0.0396
+[Epoch 52] Train Loss: 0.0468 | Val Loss: 0.0360
+[Epoch 53] Train Loss: 0.0420 | Val Loss: 0.0459
+[Epoch 54] Train Loss: 0.0408 | Val Loss: 0.0347
+[Epoch 55] Train Loss: 0.0410 | Val Loss: 0.0436
+[Epoch 56] Train Loss: 0.0435 | Val Loss: 0.0287
+[Epoch 57] Train Loss: 0.0366 | Val Loss: 0.0361
+[Epoch 58] Train Loss: 0.0399 | Val Loss: 0.0382
+[Epoch 59] Train Loss: 0.0389 | Val Loss: 0.0376
+[Epoch 60] Train Loss: 0.0403 | Val Loss: 0.0328
+[Epoch 61] Train Loss: 0.0388 | Val Loss: 0.0352
+[Epoch 62] Train Loss: 0.0378 | Val Loss: 0.0303
+[Epoch 63] Train Loss: 0.0379 | Val Loss: 0.0363
+[Epoch 64] Train Loss: 0.0361 | Val Loss: 0.0439
+[Epoch 65] Train Loss: 0.0357 | Val Loss: 0.0319
+[Epoch 66] Train Loss: 0.0329 | Val Loss: 0.0333
+[Epoch 67] Train Loss: 0.0385 | Val Loss: 0.0281
+[Epoch 68] Train Loss: 0.0359 | Val Loss: 0.0349
+[Epoch 69] Train Loss: 0.0392 | Val Loss: 0.0339
+[Epoch 70] Train Loss: 0.0390 | Val Loss: 0.0266
+[Epoch 71] Train Loss: 0.0378 | Val Loss: 0.0322
+[Epoch 72] Train Loss: 0.0375 | Val Loss: 0.0334
+[Epoch 73] Train Loss: 0.0381 | Val Loss: 0.0444
+[Epoch 74] Train Loss: 0.0364 | Val Loss: 0.0299
+[Epoch 75] Train Loss: 0.0367 | Val Loss: 0.0343
+[Epoch 76] Train Loss: 0.0337 | Val Loss: 0.0336
+[Epoch 77] Train Loss: 0.0360 | Val Loss: 0.0278
+[Epoch 78] Train Loss: 0.0378 | Val Loss: 0.0333
+[Epoch 79] Train Loss: 0.0380 | Val Loss: 0.0380
+[Epoch 80] Train Loss: 0.0374 | Val Loss: 0.0368
+[Epoch 81] Train Loss: 0.0375 | Val Loss: 0.0277
+[Epoch 82] Train Loss: 0.0361 | Val Loss: 0.0285
+[Epoch 83] Train Loss: 0.0357 | Val Loss: 0.0329
+[Epoch 84] Train Loss: 0.0339 | Val Loss: 0.0320
+[Epoch 85] Train Loss: 0.0353 | Val Loss: 0.0340
+[Epoch 86] Train Loss: 0.0363 | Val Loss: 0.0251
+[Epoch 87] Train Loss: 0.0362 | Val Loss: 0.0354
+[Epoch 88] Train Loss: 0.0401 | Val Loss: 0.0289
+[Epoch 89] Train Loss: 0.0377 | Val Loss: 0.0440
+[Epoch 90] Train Loss: 0.0359 | Val Loss: 0.0245
+[Epoch 91] Train Loss: 0.0352 | Val Loss: 0.0349
+[Epoch 92] Train Loss: 0.0362 | Val Loss: 0.0340
+[Epoch 93] Train Loss: 0.0352 | Val Loss: 0.0309
+[Epoch 94] Train Loss: 0.0323 | Val Loss: 0.0332
+[Epoch 95] Train Loss: 0.0358 | Val Loss: 0.0344
+[Epoch 96] Train Loss: 0.0353 | Val Loss: 0.0318
+[Epoch 97] Train Loss: 0.0355 | Val Loss: 0.0334
+[Epoch 98] Train Loss: 0.0373 | Val Loss: 0.0315
+[Epoch 99] Train Loss: 0.0325 | Val Loss: 0.0379
+[Epoch 100] Train Loss: 0.0350 | Val Loss: 0.0259
+Traceback (most recent call last):
+  File "/content/drive/Othercomputers/My Mac/Desktop/Ayna/src/training/train.py", line 102, in <module>
+    wandb.save("models/unetpp_polygon.pth", base_path=".")
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 398, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 456, in wrapper_fn
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 443, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 2079, in save
+    return self._save(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/wandb/sdk/wandb_run.py", line 2138, in _save
+    target_path.symlink_to(source_path)
+  File "/usr/lib/python3.11/pathlib.py", line 1198, in symlink_to
+    os.symlink(target, self, target_is_directory)
+OSError: [Errno 95] Operation not supported: '/content/drive/Othercomputers/My Mac/Desktop/Ayna/models/unetpp_polygon.pth' -> '/content/drive/Othercomputers/My Mac/Desktop/Ayna/wandb/run-20250804_195228-tsomb2wu/files/models/unetpp_polygon.pth'

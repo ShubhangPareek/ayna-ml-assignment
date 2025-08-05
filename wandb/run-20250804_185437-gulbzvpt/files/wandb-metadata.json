@@ -1,0 +1,24 @@
+{
+  "os":  "Linux-6.1.123+-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.13",
+  "startedAt":  "2025-08-04T18:54:37.590720Z",
+  "program":  "/content/drive/Othercomputers/My Mac/Desktop/Ayna/src/training/train.py",
+  "codePath":  "src/training/train.py",
+  "codePathLocal":  "src/training/train.py",
+  "email":  "pareekshubhang@gmail.com",
+  "root":  "/content/drive/Othercomputers/My Mac/Desktop/Ayna",
+  "host":  "18d719508e18",
+  "executable":  "/usr/bin/python3",
+  "cpu_count":  1,
+  "cpu_count_logical":  2,
+  "disk":  {
+    "/":  {
+      "total":  "115658190848",
+      "used":  "45387116544"
+    }
+  },
+  "memory":  {
+    "total":  "13608370176"
+  },
+  "writerId":  "yt9ad97ym68jzhiyb82hnpi6damjavhc"
+}

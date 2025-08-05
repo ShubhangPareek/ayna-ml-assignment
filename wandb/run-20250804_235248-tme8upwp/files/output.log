@@ -1,0 +1,21 @@
+✅ Using device: cpu
+Traceback (most recent call last):
+  File "/Users/shubh/Desktop/Ayna/src/training/train.py", line 56, in <module>
+    preds = model(x)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 394, in _forward_unimplemented
+    raise NotImplementedError(
+NotImplementedError: Module [UNet] is missing the required "forward" function
+Traceback (most recent call last):
+  File "/Users/shubh/Desktop/Ayna/src/training/train.py", line 56, in <module>
+    preds = model(x)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/shubh/.pyenv/versions/3.10.12/lib/python3.10/site-packages/torch/nn/modules/module.py", line 394, in _forward_unimplemented
+    raise NotImplementedError(
+NotImplementedError: Module [UNet] is missing the required "forward" function

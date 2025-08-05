@@ -1,0 +1,49 @@
+✅ Using device: cpu
+[Epoch 1] Train Loss: 0.7732 | Val Loss: 5.6562
+[Epoch 2] Train Loss: 0.2349 | Val Loss: 1.0297
+[Epoch 3] Train Loss: 0.1408 | Val Loss: 0.9027
+[Epoch 4] Train Loss: 0.1251 | Val Loss: 0.2739
+[Epoch 5] Train Loss: 0.1009 | Val Loss: 0.1810
+[Epoch 6] Train Loss: 0.1063 | Val Loss: 0.0992
+[Epoch 7] Train Loss: 0.0910 | Val Loss: 0.0718
+[Epoch 8] Train Loss: 0.0868 | Val Loss: 0.3188
+[Epoch 9] Train Loss: 0.0796 | Val Loss: 0.0900
+[Epoch 10] Train Loss: 0.0755 | Val Loss: 0.1255
+[Epoch 11] Train Loss: 0.0683 | Val Loss: 0.1046
+[Epoch 12] Train Loss: 0.0673 | Val Loss: 0.1009
+[Epoch 13] Train Loss: 0.0699 | Val Loss: 0.0544
+[Epoch 14] Train Loss: 0.0633 | Val Loss: 0.1240
+[Epoch 15] Train Loss: 0.0644 | Val Loss: 0.0536
+[Epoch 16] Train Loss: 0.0610 | Val Loss: 0.0651
+[Epoch 17] Train Loss: 0.0572 | Val Loss: 0.0564
+[Epoch 18] Train Loss: 0.0537 | Val Loss: 0.0322
+[Epoch 19] Train Loss: 0.0558 | Val Loss: 0.0465
+[Epoch 20] Train Loss: 0.0476 | Val Loss: 0.0335
+[Epoch 21] Train Loss: 0.0468 | Val Loss: 0.0377
+[Epoch 22] Train Loss: 0.0474 | Val Loss: 0.0340
+[Epoch 23] Train Loss: 0.0478 | Val Loss: 0.0405
+[Epoch 24] Train Loss: 0.0469 | Val Loss: 0.0284
+[Epoch 25] Train Loss: 0.0497 | Val Loss: 0.0400
+[Epoch 26] Train Loss: 0.0517 | Val Loss: 0.0348
+[Epoch 27] Train Loss: 0.0464 | Val Loss: 0.0356
+[Epoch 28] Train Loss: 0.0415 | Val Loss: 0.0377
+[Epoch 29] Train Loss: 0.0443 | Val Loss: 0.0359
+[Epoch 30] Train Loss: 0.0433 | Val Loss: 0.0375
+[Epoch 31] Train Loss: 0.0444 | Val Loss: 0.0440
+[Epoch 32] Train Loss: 0.0492 | Val Loss: 0.0370
+[Epoch 33] Train Loss: 0.0455 | Val Loss: 0.0417
+[Epoch 34] Train Loss: 0.0447 | Val Loss: 0.0438
+[Epoch 35] Train Loss: 0.0389 | Val Loss: 0.0426
+[Epoch 36] Train Loss: 0.0426 | Val Loss: 0.0322
+[Epoch 37] Train Loss: 0.0461 | Val Loss: 0.0346
+Traceback (most recent call last):
+  File "/content/drive/Othercomputers/My Mac/Desktop/Ayna/src/training/train.py", line 71, in <module>
+    loss.backward()
+  File "/usr/local/lib/python3.11/dist-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.11/dist-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
